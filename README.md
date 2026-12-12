@@ -2,11 +2,11 @@
 
 **An AI receptionist that answers customers on WhatsApp, quotes prices and books appointments in Google Calendar. One codebase that adapts to any business by swapping a few files.**
 
-Built by [Nicholas Thaylor](https://www.linkedin.com/in/[PREENCHER]) · Product of [NN Tech](https://nntecnologia.com) · Node.js · TypeScript · Claude · Gemini
+Built by [Nicholas Thaylor](https://github.com/NiikeBR) · Product of [NN Tech](https://nntecnologia.com) · Node.js · TypeScript · Claude · Gemini
 
 > This is a case study. The source code is private because it contains client data. Happy to walk through it in a call.
 
-![Demo](docs/demo.gif) <!-- [PREENCHER] gravar 20–30 s de conversa real no celular, com dados de teste -->
+![A simulated customer asks for a price and a time slot; the owner gets a ready summary](docs/demo.png)
 
 ---
 
@@ -89,7 +89,7 @@ Every project has a short `CLAUDE.md` with its rules, and every decision is logg
 - ⏳ Shared VPS hosting and onboarding for paying clients
 - ⏳ Official WhatsApp Cloud API for clients who need it
 
-**Results:** [PREENCHER — ex.: conversas atendidas, horários marcados, tempo médio de resposta. Só números medidos.]
+**Results so far:** early pilot, so the numbers are still small and I'd rather show them as they are. The first weekly owner report (December 3, 2026) logged 1 customer conversation: it arrived at 11 pm, outside business hours, and ended in a pre-booking that would otherwise have waited until morning. The same report turned the customer's own words ("deu tela azul", "travou tudo") into three ad angles and post ideas. Volume numbers will be added as the pilot grows.
 
 ## Tech stack
 
@@ -97,4 +97,4 @@ Every project has a short `CLAUDE.md` with its rules, and every decision is logg
 
 ---
 
-**Want this for your business, or want to talk about AI agents?** [LinkedIn](https://www.linkedin.com/in/[PREENCHER]) · [nntecnologia.com](https://nntecnologia.com)
+**Want this for your business, or want to talk about AI agents?** [GitHub](https://github.com/NiikeBR) · [nntecnologia.com](https://nntecnologia.com)
