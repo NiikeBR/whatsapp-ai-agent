@@ -2,7 +2,7 @@
 
 **An AI receptionist that answers customers on WhatsApp, quotes prices and books appointments in Google Calendar. One codebase that adapts to any business by swapping a few files.**
 
-Built by [Nicholas Thaylor](https://github.com/NiikeBR) · Product of [NN Tech](https://nntecnologia.com) · Node.js · TypeScript · Claude · Gemini
+Built by [Nicholas Thaylor](https://www.linkedin.com/in/nicholas-thaylor/) · Product of [NN Tech](https://nntecnologia.com) · Node.js · TypeScript · Claude · Gemini
 
 > This is a case study. The source code is private because it contains client data. Happy to walk through it in a call.
 
@@ -97,4 +97,4 @@ Every project has a short `CLAUDE.md` with its rules, and every decision is logg
 
 ---
 
-**Want this for your business, or want to talk about AI agents?** [GitHub](https://github.com/NiikeBR) · [nntecnologia.com](https://nntecnologia.com)
+**Want this for your business, or want to talk about AI agents?** [LinkedIn](https://www.linkedin.com/in/nicholas-thaylor/) · [nntecnologia.com](https://nntecnologia.com)
